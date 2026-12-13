@@ -54,11 +54,10 @@
 ## 🚀 Featured Projects
 
 | Project | Description | Technologies |
-|---------|-------------|--------------|
-| [StockMaster](https://stockmaster-retail.vercel.app/) | Smart Retail Management, Inventory, Billing and POS System | React, Flask, MongoDB |
-| Jail Management System | Role-based prison, staff, visitor and cell management system | Python, Flask, MongoDB, JavaScript |
-| IntelliCrash | IoT-based Accident Detection and Severity Estimation | Python, IoT, Deep Learning |
-
+|---|---|---|
+| [StockMaster](https://stockmaster-retail.vercel.app/) | Smart Retail Management, Inventory, Billing and POS System | HTML, CSS, JavaScript, React, Python, Flask, MongoDB |
+| [Jail Management System](https://jail-management-system.vercel.app/) | Role-based prison, staff, visitor and cell management system | HTML, CSS, JavaScript, Python, Flask, MongoDB |
+| IntelliCrash | IoT-based Accident Detection and Severity Estimation | Python, Raspberry Pi, IoT, Deep Learning, GPS, IMU |
 ---
 
 ## 🌐 Live Project

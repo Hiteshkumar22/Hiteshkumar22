@@ -67,16 +67,7 @@
 [![JMS](https://img.shields.io/badge/Visit-Jail_Management_System-16A34A?style=for-the-badge&logo=vercel)](https://jail-management-system.vercel.app/)
 ---
 
-## 📚 Core Computer Science Subjects
 
-- Data Structures and Algorithms
-- Object-Oriented Programming
-- Database Management Systems
-- Operating Systems
-- Software Engineering
-- Cloud Computing and DevOps
-
----
 
 ## 🤝 Connect With Me
 

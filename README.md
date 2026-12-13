@@ -60,10 +60,11 @@
 | IntelliCrash | IoT-based Accident Detection and Severity Estimation | Python, Raspberry Pi, IoT, Deep Learning, GPS, IMU |
 ---
 
-## 🌐 Live Project
+## 🌐 Live Projects
 
 [![StockMaster](https://img.shields.io/badge/Visit-StockMaster-2563EB?style=for-the-badge&logo=vercel)](https://stockmaster-retail.vercel.app/)
 
+[![JMS](https://img.shields.io/badge/Visit-Jail_Management_System-16A34A?style=for-the-badge&logo=vercel)](https://jail-management-system.vercel.app/)
 ---
 
 ## 📚 Core Computer Science Subjects
